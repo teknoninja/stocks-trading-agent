@@ -1,17 +1,12 @@
 {
   "currency": "INR",
   "starting_cash": 20000.0,
-  "cash": 16679.499900000003,
+  "cash": 19260.100000000002,
   "positions": {
-    "ICICIBANK.NS": {
+    "SBIN.NS": {
       "qty": 1,
-      "avg_price": 1378.3,
-      "opened_at": "2026-10-28T09:13:59.318321+00:00"
-    },
-    "BHARTIARTL.NS": {
-      "qty": 1,
-      "avg_price": 1959.2,
-      "opened_at": "2026-10-28T09:14:10.838159+00:00"
+      "avg_price": 1111.0,
+      "opened_at": "2026-12-04T03:49:52.692215+00:00"
     }
   },
   "trades": [
@@ -254,6 +249,33 @@
       "side": "buy",
       "qty": 1,
       "price": 1959.2
+    },
+    {
+      "ts": "2026-12-04T03:49:50.836988+00:00",
+      "symbol": "ICICIBANK.NS",
+      "side": "sell",
+      "qty": 1,
+      "price": 1636.0,
+      "pnl": 257.7,
+      "reason": "take_profit",
+      "tier": "winner"
+    },
+    {
+      "ts": "2026-12-04T03:49:52.692222+00:00",
+      "symbol": "SBIN.NS",
+      "side": "buy",
+      "qty": 1,
+      "price": 1111.0
+    },
+    {
+      "ts": "2026-12-04T03:50:00.324386+00:00",
+      "symbol": "BHARTIARTL.NS",
+      "side": "sell",
+      "qty": 1,
+      "price": 2055.6001,
+      "pnl": 96.4,
+      "reason": "time_exit",
+      "tier": "winner"
     }
   ],
   "equity_history": [
@@ -884,8 +906,12 @@
     {
       "ts": "2026-10-30T09:29:14.165953+00:00",
       "equity": 20040.6
+    },
+    {
+      "ts": "2026-12-04T03:50:01.824597+00:00",
+      "equity": 20371.1
     }
   ],
   "created_at": "2026-07-18T14:24:38.308209+00:00",
-  "updated_at": "2026-10-30T09:29:14.165985+00:00"
+  "updated_at": "2026-12-04T03:50:01.824628+00:00"
 }
