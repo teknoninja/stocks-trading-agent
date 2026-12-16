@@ -1,27 +1,12 @@
 {
   "currency": "INR",
   "starting_cash": 20000.0,
-  "cash": 13690.900000000003,
+  "cash": 17554.800000000007,
   "positions": {
-    "SBIN.NS": {
-      "qty": 1,
-      "avg_price": 1111.0,
-      "opened_at": "2026-12-04T03:49:52.692215+00:00"
-    },
-    "ICICIBANK.NS": {
-      "qty": 1,
-      "avg_price": 1657.8,
-      "opened_at": "2026-12-04T08:54:13.914772+00:00"
-    },
     "TCS.NS": {
       "qty": 1,
       "avg_price": 2679.0,
       "opened_at": "2026-12-10T03:58:50.303818+00:00"
-    },
-    "INFY.NS": {
-      "qty": 1,
-      "avg_price": 1232.4,
-      "opened_at": "2026-12-10T03:58:52.304860+00:00"
     }
   },
   "trades": [
@@ -312,6 +297,36 @@
       "side": "buy",
       "qty": 1,
       "price": 1232.4
+    },
+    {
+      "ts": "2026-12-16T06:23:22.245376+00:00",
+      "symbol": "INFY.NS",
+      "side": "sell",
+      "qty": 1,
+      "price": 1125.2,
+      "pnl": -107.2,
+      "reason": "stop_loss",
+      "tier": "winner"
+    },
+    {
+      "ts": "2026-12-16T06:23:27.209673+00:00",
+      "symbol": "ICICIBANK.NS",
+      "side": "sell",
+      "qty": 1,
+      "price": 1649.0,
+      "pnl": -8.8,
+      "reason": "time_exit",
+      "tier": "winner"
+    },
+    {
+      "ts": "2026-12-16T06:23:29.214672+00:00",
+      "symbol": "SBIN.NS",
+      "side": "sell",
+      "qty": 1,
+      "price": 1089.7,
+      "pnl": -21.3,
+      "reason": "breakeven",
+      "tier": "winner"
     }
   ],
   "equity_history": [
@@ -958,8 +973,12 @@
     {
       "ts": "2026-12-11T06:27:40.161987+00:00",
       "equity": 20319.2
+    },
+    {
+      "ts": "2026-12-16T06:23:40.646723+00:00",
+      "equity": 20134.8
     }
   ],
   "created_at": "2026-07-18T14:24:38.308209+00:00",
-  "updated_at": "2026-12-11T06:27:40.162014+00:00"
+  "updated_at": "2026-12-16T06:23:40.646751+00:00"
 }
